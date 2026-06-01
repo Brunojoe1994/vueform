@@ -132,7 +132,7 @@
     "jest-environment-jsdom-sixteen": "^1.0.3",
     "jest-transform-stub": "^2.0.0",
     "json-loader": "^0.5.7",
-    "locutus": "^2.0.16",
+    "locutus": "^3.0.36",
     "module-alias": "^2.2.3",
     "moxios": "^0.4.0",
     "mutationobserver-shim": "^0.3.7",
